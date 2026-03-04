@@ -3,6 +3,12 @@
 A machine learning web application built with **Streamlit** that classifies customer reviews as **Positive**, **Negative**, or **Neutral** using an end-to-end NLP pipeline.
 
 ---
+INPUT APP INTERFACE
+<img width="1218" height="778" alt="sentiment photo" src="https://github.com/user-attachments/assets/2078a7e8-c71e-4d3d-9727-9877060c0937" />
+output
+![Uploading Screenshot 2026-03-04 144947.png…]()
+
+
 
 ## 📌 Project Overview
 
