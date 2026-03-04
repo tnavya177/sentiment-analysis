@@ -10,6 +10,7 @@ output
 
 
 
+
 ## 📌 Project Overview
 
 This project uses a dataset of 10,000 customer reviews to train and compare multiple classifiers — Naive Bayes, Logistic Regression, and SVM — achieving **93% classification accuracy**. Text is preprocessed using NLTK and features are extracted using TF-IDF and CountVectorizer.
